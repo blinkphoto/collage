@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CoolCollage — Support & Privacy</title>
+  <meta name="description" content="Support and Privacy Policy page for CoolCollage, a movie-inspired collage & photo maker app." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #050b1e;
+      --bg-card: #111627;
+      --bg-soft: #191f33;
+      --accent: #c79cff;
+      --accent-strong: #705cff;
+      --accent-soft: #e4d5ff;
+      --text-main: #ffffff;
+      --text-muted: #aeb4d4;
+      --radius-lg: 20px;
+      --shadow-soft: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(112, 92, 255, 0.35), transparent 55%),
+        radial-gradient(circle at bottom right, rgba(199, 156, 255, 0.35), transparent 55%),
+        var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent-soft);
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 18px 40px;
+    }
+
+    /* Header / Nav */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 8px 0 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 12px;
+      background: radial-gradient(circle at 20% 20%, #ffffff, #c79cff);
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.18), var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      inset: 18%;
+      border-radius: 10px;
+      border: 2px solid rgba(5, 11, 30, 0.7);
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-soft);
+    }
+
+    /* Hero */
+    .hero {
+      margin-top: 10px;
+      padding: 20px 18px 22px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(199,156,255,0.18), rgba(9,13,34,0.95));
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(199,156,255,0.35);
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(8, 11, 32, 0.85);
+      border: 1px solid rgba(199,156,255,0.45);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-soft);
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.8rem, 3vw, 2.2rem);
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--text-muted);
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      border: 1px solid rgba(199,156,255,0.5);
+      background: rgba(9, 13, 34, 0.85);
+      color: var(--accent-soft);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-strong), var(--accent));
+      border-color: transparent;
+      color: #ffffff;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 28px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    p.lead {
+      color: var(--text-muted);
+      margin-top: 0;
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 16px 16px 14px;
+      border: 1px solid rgba(199,156,255,0.22);
+      box-shadow: var(--shadow-soft);
+      font-size: 0.93rem;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--text-muted);
+    }
+
+    li + li {
+      margin-top: 4px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(112, 92, 255, 0.2);
+      color: var(--accent-soft);
+      font-size: 0.75rem;
+      margin-bottom: 4px;
+    }
+
+    .mini-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .mini-grid {
+        grid-template-columns: 1.3fr 1fr;
+      }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+
+    th, td {
+      padding: 8px 6px;
+      text-align: left;
+      border-bottom: 1px solid rgba(199,156,255,0.18);
+    }
+
+    th {
+      color: var(--accent-soft);
+      font-weight: 600;
+      background: var(--bg-soft);
+    }
+
+    .note {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(199,156,255,0.18);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- Top bar -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-name">CoolCollage</div>
+      </div>
+      <nav class="nav-links">
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" aria-label="CoolCollage support and privacy">
+      <div class="hero-tag">Support &amp; Privacy</div>
+      <h1>Help Center for CoolCollage</h1>
+      <p>Create movie-inspired collages and custom photos. This page explains how to get help and how we handle your data.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#support">Get Support</a>
+        <a class="btn" href="#privacy">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section id="support">
+      <h2>Support</h2>
+      <p class="lead">Having trouble with templates, saving images, or movie lists? Try these quick steps first.</p>
+
+      <div class="mini-grid">
+        <div class="card">
+          <span class="pill">Quick tips</span>
+          <ul>
+            <li>Update the app to the latest version from the store.</li>
+            <li>Check that <strong>Photos</strong> and <strong>Camera</strong> permissions are enabled in system settings.</li>
+            <li>Make sure you have enough free storage to export collages in high quality.</li>
+            <li>If something looks wrong, close and reopen the app, then try again.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <span class="pill">When you contact us</span>
+          <ul>
+            <li>Your device model and OS version.</li>
+            <li>A short description of the issue.</li>
+            <li>Screenshots or screen recordings if possible.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="lead">We keep your creative work on your device as much as possible and only collect the minimum data needed to improve the app.</p>
+
+      <div class="card">
+        <h3>Data we may collect</h3>
+        <table aria-label="Data collection">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Examples</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Diagnostics</td>
+              <td>Crash logs, performance data</td>
+              <td>Find bugs and improve stability.</td>
+            </tr>
+            <tr>
+              <td>Usage analytics (optional)</td>
+              <td>Which features are used, generic device info</td>
+              <td>Understand what to improve and prioritize.</td>
+            </tr>
+            <tr>
+              <td>Support messages</td>
+              <td>Email address, message content</td>
+              <td>Reply to your questions and support requests.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="note"><strong>Photos &amp; camera content are used only to create your collages and edited images. They are not uploaded to our servers unless a specific feature clearly states this.</strong></p>
+      </div>
+
+      <section style="margin-top:20px;">
+        <div class="card">
+          <h3>Photos, Camera &amp; Movie Data</h3>
+          <ul>
+            <li><strong>Photos:</strong> Access is used so you can import pictures into templates and collages. Editing happens on your device.</li>
+            <li><strong>Camera:</strong> Used for selfie or live photo features when you grant permission.</li>
+            <li><strong>Movie &amp; TV info:</strong> Titles, posters or metadata may be provided by third-party APIs (for example, TMDb or similar services). CoolCollage is not affiliated with any movie studio or streaming provider.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section style="margin-top:16px;">
+        <div class="card">
+          <h3>Your choices &amp; rights</h3>
+          <ul>
+            <li>Disable analytics (if available in the in-app settings) or via your device’s privacy controls.</li>
+            <li>Change or revoke Camera/Photos permissions in your device settings at any time.</li>
+            <li>Contact us if you want to request deletion of support emails or related data.</li>
+          </ul>
+          <p class="note">We may update this policy as the app evolves. Changes will be reflected on this page.</p>
+          <p class="note"><em>Last updated: November 2025</em></p>
+        </div>
+      </section>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="lead">If you still need help or have privacy questions, reach out to us.</p>
+      <div class="card">
+        <p>Email: <a href="mailto:thuvanbui0304@icloud.com">thuvanbui0304@icloud.com</a></p>
+        <p>Please include your device model, OS version, and a short description of the issue.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> CoolCollage. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
